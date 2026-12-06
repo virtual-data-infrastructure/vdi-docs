@@ -13,7 +13,16 @@ infrastructure (VDI). It includes:
   transparently download files from remote resources while a program runs
 - utilities for managing views on a VDI server and inspecting generated logs
 
-## Requirements
+## Package contents
+
+Release wheels bundle EESSI-versioned libraries such as
+`libvdi_eessi2025.06.so`. The compatible CPU architecture is identified by the
+wheel's platform tag, and the matching library is selected automatically when
+`vdi run` starts.
+
+## Getting started
+
+### Requirements
 
 - An initialized EESSI environment. Published wheels support several documented
   EESSI versions.
@@ -28,7 +37,7 @@ infrastructure (VDI). It includes:
 See the [EESSI access documentation](https://www.eessi.io/docs/getting_access/is_eessi_accessible/)
 for mounting and initialization options.
 
-## Installation
+### Installation
 
 Create a virtual environment with EESSI's Python and install the published
 client from PyPI:

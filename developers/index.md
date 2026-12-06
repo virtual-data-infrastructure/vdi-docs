@@ -7,4 +7,13 @@ title: Developers
 
 Documentation for developers working on or integrating with the Virtual Data Infrastructure.
 
-<p class="coming-soon">Content will be added here in the future.</p>
+## Source code
+
+<ul class="repo-list">
+  {% for repo in site.data.repos %}
+  <li>
+    <a href="{{ repo.url }}">{{ repo.name }}</a>
+    <p>{{ repo.description }}</p>
+  </li>
+  {% endfor %}
+</ul>
