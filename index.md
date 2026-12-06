@@ -9,15 +9,10 @@ title: Home
   <p>A shared platform for managing virtual data resources.</p>
 </div>
 
-## Repositories
-
-<ul class="repo-list">
-  {% for repo in site.data.repos %}
-  <li>
-    <a href="{{ repo.url }}">{{ repo.name }}</a>
-    <p>{{ repo.description }}</p>
-  </li>
-  {% endfor %}
-</ul>
+<div class="getting-started-box">
+  <h2>Getting started for users</h2>
+  <p>Installing the <a href="https://pypi.org/project/vdi-client/">vdi client</a> is all that's needed.</p>
+  <p><a class="button" href="{{ '/users/' | relative_url }}#getting-started">Get started →</a></p>
+</div>
 
 <p class="coming-soon">More content will be added here in the future.</p>
